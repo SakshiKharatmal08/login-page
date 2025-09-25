@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(210deg, lavender,lightblue);
+    display: grid;
+    place-content: center;
+}
+form{
+    width: 350px;
+    padding: 15px 25px;
+    background: lavender;
+    border-radius: 5px;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.187);
+}
+form h2{
+    margin-bottom: 20px;
+    color: navy;
+    text-align: center;
+}
+form .input-field{
+    width: 100%;
+    margin-bottom: 12px;
+
+}
+form .input-field label{
+    font-size: 0.9em;
+    font-weight: 510;
+    color: #333;
+}
+form .input-field input{
+    width: 100%;
+    margin-top: 4px;
+    padding: 8px;
+    border: 1px solid #222;
+    border-radius: 5px;
+    outline: none;
+    transition: all ease-in 0.2s;
+}
+form .input-field:focus-within label{
+    color: navy;
+}
+form .input-field:focus-within input{
+    border: 1px solid navy;
+}
+form p{
+    width: 100%;
+    text-align: center;
+    font-weight: 620;
+    margin-bottom: 12px;
+}
+form .error{
+    color: red;
+}
+form .success{
+    color: green;
+}
+form button{
+    width: 100%;
+    padding: 10px;
+    font-weight: 620;
+    margin-top: 10px;
+    background: navy;
+    color: whitesmoke;
+    border: 2px solid navy;
+    outline: none;
+    transition: all ease-in 0.2s;
+    border-radius: 5px;
+}
+form button:active{
+    scale: 0.85;
+}
